@@ -8,6 +8,12 @@ names: ['BALL', 'GLASSES', 'TICTAC BOX']
 roboflow:
   workspace: vaibhav-aryan-s-workspace-ju0aj
   project: yolo26-7usto
+<<<<<<< HEAD
   version: 3
   license: Platform Dataset License 1.0
   url: https://universe.roboflow.com/vaibhav-aryan-s-workspace-ju0aj/yolo26-7usto/dataset/3
+=======
+  version: 2
+  license: Platform Dataset License 1.0
+  url: https://universe.roboflow.com/vaibhav-aryan-s-workspace-ju0aj/yolo26-7usto/dataset/2
+>>>>>>> 0842f9da473c36a3f5b4e16199b18bcb4dc4670a
