@@ -1,15 +1,8 @@
 
-<<<<<<< HEAD
 YOLO26 - v3 2026-12-19 11:28am
 ==============================
 
 This dataset was exported via roboflow.com on December 19, 2026 at 6:00 AM GMT
-=======
-YOLO26 - v2 2026-12-19 2:04am
-==============================
-
-This dataset was exported via roboflow.com on December 18, 2026 at 8:35 PM GMT
->>>>>>> 0842f9da473c36a3f5b4e16199b18bcb4dc4670a
 
 Roboflow is an end-to-end computer vision platform that helps you
 * collaborate with your team on computer vision projects
@@ -24,11 +17,7 @@ visit https://github.com/roboflow/notebooks
 
 To find over 100k other datasets and pre-trained models, visit https://universe.roboflow.com
 
-<<<<<<< HEAD
 The dataset includes 2603 images.
-=======
-The dataset includes 2389 images.
->>>>>>> 0842f9da473c36a3f5b4e16199b18bcb4dc4670a
 YOLO26 are annotated in YOLO26 format.
 
 The following pre-processing was applied to each image:
